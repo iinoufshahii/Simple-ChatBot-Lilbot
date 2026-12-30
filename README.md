@@ -5,6 +5,10 @@ A lightweight, full-stack AI chatbot with a modern dark UI, persistent memory, a
 <img width="1774" height="887" alt="ChatGPT Image May 7, 2026, 02_08_10 PM" src="https://github.com/user-attachments/assets/60eac9f2-6cd2-447f-af6e-54ca1393e6c4" />
 
 
+## 🎬 Demo
+
+![Lilbot in use: asking questions, getting a formatted answer with code, a follow-up that uses the earlier chat, copying a reply, and the chat still there after a page reload](docs/demo.gif)
+
 ## ✨ Features
 
 - **Lilbot Personality**: Bot identifies as "Lilbot" with a friendly, helpful personality
